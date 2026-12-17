@@ -32,6 +32,7 @@
 | release | Манифесты для автоматического развёртывания |
 
 Для основной ветки main создано правило защиты `main-protect`.
+<img width="1457" height="843" alt="image" src="https://github.com/user-attachments/assets/61e85b26-337e-46e9-8686-732f3c7099ba" />
 
 
 
