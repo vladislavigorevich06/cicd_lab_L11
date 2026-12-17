@@ -97,7 +97,8 @@ kubectl port-forward -n devops-psu svc/service-devops 12345:12345
 ```
 
 Первая версия приложения доступна по адресу http://localhost:12345.
-<img width="601" height="151" alt="image" src="https://github.com/user-attachments/assets/14d9278e-1d20-4030-8fcf-fecfa97560c1" />
+<img width="282" height="52" alt="image" src="https://github.com/user-attachments/assets/423fa7de-e437-4bf5-a080-4a1fa3445c61" />
+
 
 
 
