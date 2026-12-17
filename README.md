@@ -50,17 +50,20 @@
 - `push_to_registry` — сборка и публикация Docker-образа.
 - `touch-k8s-manifest` — обновление Kubernetes-манифеста в ветке release.
 
+<img width="1518" height="372" alt="image" src="https://github.com/user-attachments/assets/99cdcfd5-3b72-421e-87a9-288f98f943cb" />
 
 
 
 Общий результат выполнения пайплайнов GitHub Actions:
 
+<img width="1298" height="517" alt="image" src="https://github.com/user-attachments/assets/60d3d4c0-360b-4268-ab86-cd9ab7545a3a" />
 
 
 
 Docker-образы публикуются в репозитории `vladislavigorevich/devops-psu` с тегом latest и уникальным идентификатором коммита.
 
 
+<img width="951" height="571" alt="image" src="https://github.com/user-attachments/assets/9c84a672-6936-45a2-b75c-e3d5df744977" />
 
 
 ## 4. Continuous Deployment
@@ -79,6 +82,8 @@ kubectl get pods -n argocd
 Создано приложение devops-psu, отслеживающее Kubernetes-манифесты из ветки release. Включена автоматическая синхронизация состояния кластера с GitHub.
 
 Первоначальное развёртывание успешно завершено. Приложение получило статусы Healthy и Synced.
+<img width="1610" height="803" alt="image" src="https://github.com/user-attachments/assets/2fed2cef-5bfe-435a-89dc-fc230722d75f" />
+
 
 
 
@@ -92,6 +97,7 @@ kubectl port-forward -n devops-psu svc/service-devops 12345:12345
 ```
 
 Первая версия приложения доступна по адресу http://localhost:12345.
+<img width="601" height="151" alt="image" src="https://github.com/user-attachments/assets/14d9278e-1d20-4030-8fcf-fecfa97560c1" />
 
 
 
@@ -103,6 +109,7 @@ kubectl port-forward -n devops-psu svc/service-devops 12345:12345
 
 В результате работы CI/CD-процесса опубликован новый образ, обновлены манифесты и развёрнута вторая версия приложения в Kubernetes.
 
+<img width="573" height="117" alt="image" src="https://github.com/user-attachments/assets/35c88a89-d0ad-490a-b2e0-f9231a2c2f1d" />
 
 
 
