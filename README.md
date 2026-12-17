@@ -16,6 +16,7 @@
 - `build-test` — сборка Docker-образа, запуск контейнера и проверка HTTP-запросом.
 
 Все три этапа успешно выполнены.
+<img width="1892" height="496" alt="image" src="https://github.com/user-attachments/assets/f432c309-bb4a-43a5-ad0b-17c9f9d02123" />
 
 
 
