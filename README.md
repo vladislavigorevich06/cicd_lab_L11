@@ -82,7 +82,8 @@ kubectl get pods -n argocd
 Создано приложение devops-psu, отслеживающее Kubernetes-манифесты из ветки release. Включена автоматическая синхронизация состояния кластера с GitHub.
 
 Первоначальное развёртывание успешно завершено. Приложение получило статусы Healthy и Synced.
-<img width="1610" height="803" alt="image" src="https://github.com/user-attachments/assets/2fed2cef-5bfe-435a-89dc-fc230722d75f" />
+<img width="1828" height="830" alt="image" src="https://github.com/user-attachments/assets/f6c92302-d409-48b0-9192-441257f8b911" />
+
 
 
 
